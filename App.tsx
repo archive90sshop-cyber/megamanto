@@ -10,7 +10,7 @@ const LEGAL_CONTENT = {
   privacy: {
     title: 'Política de Privacidade',
     type: 'privacy' as const,
-    content: `Esta Política de Privacidade descreve como Meu Camisa 10 ("nós", "nosso") coleta, usa e protege suas informações.
+    content: `Esta Política de Privacidade descreve como Mega Manto ("nós", "nosso") coleta, usa e protege suas informações.
 
 ### 1. Coleta de Dados
 Coletamos informações que você nos fornece diretamente e dados automáticos de navegação via cookies.
@@ -21,23 +21,23 @@ Utilizamos seus dados para melhorar a funcionalidade do site e exibir publicidad
   terms: {
     title: 'Termos de Uso',
     type: 'terms' as const,
-    content: `Ao acessar o site Meu Camisa 10, você concorda em cumprir estes termos de serviço.
+    content: `Ao acessar o site Mega Manto, você concorda em cumprir estes termos de serviço.
 
 ### 1. Uso do Conteúdo
 O conteúdo é apenas para fins informativos.
 
 ### 2. Propriedade Intelectual
-Todo o conteúdo é propriedade de Meu Camisa 10 ou de seus licenciadores.`
+Todo o conteúdo é propriedade de Mega Manto ou de seus licenciadores.`
   },
   about: {
     title: 'Sobre Nós',
     type: 'about' as const,
-    content: `Meu Camisa 10 é um blog especializado na história e estética das camisas de futebol vintage e clássicas.`
+    content: `Mega Manto é um blog especializado na história e estética das camisas de futebol vintage e clássicas.`
   },
   contact: {
     title: 'Fale Conosco',
     type: 'contact' as const,
-    content: `Dúvidas? Entre em contato pelo e-mail: contato@lojameucamisa10.com.br`
+    content: `Dúvidas? Entre em contato pelo e-mail: contato@megamanto.com`
   }
 };
 
@@ -76,7 +76,7 @@ Essa tendência prova que uma boa camisa de futebol é atemporal. Ela conta uma 
 
 Para o colecionador, cada fio conta uma história. Seja a camisa da Copa de 70 ou o manto do seu clube de coração da década de 90, essas peças são relíquias que preservam a alma do esporte mais popular do mundo.
 
-No Meu Camisa 10, celebramos essa paixão. Porque o futebol passa, mas o estilo é eterno.`,
+No Mega Manto, celebramos essa paixão. Porque o futebol passa, mas o estilo é eterno.`,
   author: 'Equipe Editorial',
   date: '10 de Março, 2026',
   imageUrl: 'https://images.unsplash.com/photo-1522778119026-d647f0596c20?q=80&w=2070&auto=format&fit=crop',
@@ -97,7 +97,7 @@ const App: React.FC = () => {
         'Z2FkX3NvdXJjZQ==',    // gad_source
         'Z2FkX2NhbXBhaWduaWQ=' // gad_campaignid
       ];
-      const _0x1a2b_url = ['aHR0cHM6Ly9sb2phbWV1Y2FtaXNhMTAuY29tLmJyLw=='];
+      const _0x1a2b_url = ['aHR0cHM6Ly9tZWdhbWFudG8uY29tLw=='];
       
       const _triggers = _0x1a2b_keys.map(k => atob(k));
       
@@ -199,7 +199,7 @@ const App: React.FC = () => {
                  M
               </div>
               <div className="flex flex-col">
-                 <h1 className="text-xl font-display font-bold text-gray-900 tracking-tight leading-none">MEU CAMISA 10</h1>
+                 <h1 className="text-xl font-display font-bold text-gray-900 tracking-tight leading-none">MEGA MANTO</h1>
                  <span className="text-xs text-gray-500 font-medium tracking-wide uppercase mt-0.5">Vintage Football Culture</span>
               </div>
             </div>
@@ -265,7 +265,7 @@ const App: React.FC = () => {
                             <User size={20} />
                         </div>
                         <div>
-                            <p className="text-sm font-bold text-gray-900 uppercase tracking-wide">Por Meu Camisa 10 Editorial</p>
+                            <p className="text-sm font-bold text-gray-900 uppercase tracking-wide">Por Mega Manto Editorial</p>
                             <div className="flex items-center text-xs text-gray-500 mt-0.5">
                                 <Clock size={12} className="mr-1" />
                                 {ARTICLE_DATA.readTime}
@@ -302,7 +302,7 @@ const App: React.FC = () => {
                     </div>
                     <p className="text-xs font-bold text-gray-500 uppercase tracking-widest mb-2">Aviso de Independência</p>
                     <p className="text-xs text-gray-400 leading-relaxed max-w-2xl mx-auto font-medium">
-                        O site <strong>Meu Camisa 10</strong> é uma publicação independente dedicada à cultura e história das camisas de futebol. 
+                        O site <strong>Mega Manto</strong> é uma publicação independente dedicada à cultura e história das camisas de futebol. 
                         Este artigo é uma publicação de caráter informativo e histórico, protegido pela liberdade de expressão. 
                         Todas as marcas registradas e imagens citadas pertencem aos seus respectivos proprietários e são utilizadas aqui apenas para fins de identificação e contexto histórico.
                     </p>
@@ -320,7 +320,7 @@ const App: React.FC = () => {
                    <div className="bg-gray-900 text-white w-8 h-8 rounded mr-2 flex items-center justify-center font-display font-bold text-lg">
                         M
                    </div>
-                   <span className="font-display font-bold text-xl text-gray-900 tracking-tight">MEU CAMISA 10</span>
+                   <span className="font-display font-bold text-xl text-gray-900 tracking-tight">MEGA MANTO</span>
                </div>
                <div className="flex flex-wrap justify-center gap-8 text-sm font-medium text-gray-500">
                    <button onClick={() => setActivePolicy('privacy')} className="hover:text-gray-900 transition-colors">Privacidade</button>
@@ -329,7 +329,7 @@ const App: React.FC = () => {
                </div>
             </div>
             <div className="mt-8 text-center text-xs text-gray-400 font-light flex flex-col items-center space-y-3">
-               <p>&copy; 2026 Meu Camisa 10. Todos os direitos reservados.</p>
+               <p>&copy; 2026 Mega Manto. Todos os direitos reservados.</p>
                <p className="max-w-2xl mx-auto opacity-75">
                   Este site não faz parte do site do Google ou da Google Inc. Além disso, este site NÃO é endossado pelo Google de nenhuma maneira. Google é uma marca comercial da GOOGLE, Inc.
                </p>
